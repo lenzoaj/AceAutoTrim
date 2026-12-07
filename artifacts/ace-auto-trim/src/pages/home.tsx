@@ -464,7 +464,7 @@ const [activeGallery, setActiveGallery] = useState<{
                 <a href="#" className="w-12 h-12 flex items-center justify-center border border-border text-muted-foreground hover:text-primary hover:border-primary transition-colors">
                   <Facebook className="w-5 h-5" />
                 </a>
-                <a href="#" className="w-12 h-12 flex items-center justify-center border border-border text-muted-foreground hover:text-primary hover:border-primary transition-colors">
+                <a href="https://www.instagram.com/aceautotrim/" target="_blank" rel="noopener noreferrer" aria-label="Ace Automotive Trimming on Instagram" className="w-12 h-12 flex items-center justify-center border border-border text-muted-foreground hover:text-primary hover:border-primary transition-colors">
                   <Instagram className="w-5 h-5" />
                 </a>
               </div>

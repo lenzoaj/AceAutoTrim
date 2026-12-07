@@ -310,7 +310,7 @@ const [activeGallery, setActiveGallery] = useState<{
             ].map((service, i) => {
               const isOpen = openService === i;
               return (
-                <Reveal key={i} delay={i * 60}>
+                <Reveal key={i} delay={i * 60} className="relative z-0 transition-[opacity,transform,translate] md:focus-within:z-20 md:hover:z-30">
                   <button
                     type="button"
                     onClick={() => setOpenService(isOpen ? null : i)}
@@ -328,7 +328,7 @@ const [activeGallery, setActiveGallery] = useState<{
                     )}>
                       {service.desc}
                     </p>
-                    <div className="pointer-events-none absolute left-0 top-full z-20 mt-2 hidden w-72 max-w-[80vw] translate-y-1 opacity-0 transition-all duration-200 md:block md:group-hover:translate-y-0 md:group-hover:opacity-100">
+                    <div className="pointer-events-none absolute left-0 top-full z-20 mt-2 hidden w-72 max-w-[80vw] translate-y-1 opacity-0 transition-all duration-200 md:block md:group-hover:translate-y-0 md:group-hover:opacity-100 md:group-focus-visible:translate-y-0 md:group-focus-visible:opacity-100">
                       <p className="border border-border bg-zinc-900 px-4 py-3 text-sm font-light text-muted-foreground shadow-lg">
                         {service.desc}
                       </p>
